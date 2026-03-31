@@ -1,0 +1,7 @@
+package-as: AthCore_Guild
+project-id: 1498463
+enable-nolib-creation: no
+ignore:
+  - .github
+  - .gitignore
+  - CURSEFORGE.md

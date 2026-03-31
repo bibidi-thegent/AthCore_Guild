@@ -1,0 +1,21 @@
+## Interface: 120000, 120001
+## Title: |cffFFD100Ath|rGuild
+## Notes: Guild roster, M+ leaderboards, keystones, and dungeon teleports.|n|cffFFD700/athguild|r to open.
+## Author: Bibidi
+## Version: 1.1.0
+## IconTexture: Interface\AddOns\AthCore\Textures\AthIcon
+## SavedVariables: AthGuildDB
+## SavedVariablesPerCharacter: AthGuildCharDB
+## OptionalDeps: AthCore
+## Category: Athenaeum
+
+Core.lua
+Data\DungeonTeleports.lua
+Comms.lua
+UI\MainFrame.lua
+UI\Roster.lua
+UI\Leaderboard.lua
+UI\MyMPlus.lua
+UI\Keystones.lua
+UI\Teleports.lua
+Init.lua
